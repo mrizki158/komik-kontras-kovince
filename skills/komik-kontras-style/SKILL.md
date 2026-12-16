@@ -14,13 +14,13 @@ Gunakan skill ini setelah naskah siap untuk memproduksi ilustrasi komik editoria
 
 ---
 
-## Gerbang 1 (WAJIB di Awal): Lock Karakter Tokoh Utama (Photo Character Lock)
+## Gerbang 1 (Character Lock — Default Ko Vince Sudah Tersedia)
 
-**JANGAN PERNAH mulai men-generate panel komik sebelum tokoh utama dikunci.**
-
-1. Minta user mengirim **foto referensi tokoh/karakter utama** (wajah jelas, pencahayaan terang).
-2. Ekstrak blok `[CHARACTER LOCK]` tertulis (bentuk wajah, rambut, aksesori khas, pakaian default, ekspresi tenang).
-3. Generate **1 gambar uji Master Avatar** bergaya *Cozy Ink Sketch* dan minta konfirmasi user sebelum memproduksi seluruh slide.
+- **Default Main Character (Vincent / Ko Vince) SUDAH DI-LOCK** di [assets/character/CHARACTER-LOCK.md](../../assets/character/CHARACTER-LOCK.md) bersama 2 foto studio resminya:
+  - Depan: `assets/character/kovince-front.jpg` (`https://raw.githubusercontent.com/mrizki158/komik-kontras-kovince/main/assets/character/kovince-front.jpg`)
+  - Multi-Angle (0° / 45° / 90°): `assets/character/kovince-multi-angle.jpg` (`https://raw.githubusercontent.com/mrizki158/komik-kontras-kovince/main/assets/character/kovince-multi-angle.jpg`)
+- **AI tidak perlu meminta foto acuan ulang** selama tokoh utamanya adalah **Vincent / Ko Vince** — langsung injeksi blok `[CHARACTER LOCK]` dan gunakan kedua foto tersebut sebagai referensi visual.
+- Hanya minta foto baru apabila user secara eksplisit ingin membuat konten untuk **karakter/tokoh lain** di luar Ko Vince.
 
 ---
 

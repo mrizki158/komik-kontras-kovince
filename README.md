@@ -8,10 +8,11 @@ Dirancang agar AI lain (**Claude, ChatGPT, Gemini, Cursor, Antigravity**) bisa l
 
 ## Urutan Baca Cepat untuk AI
 
-1. **[brief-ko-vince.md](./brief-ko-vince.md)** — Profil & persona Ko Vince, target audiens, pilar konten (`40/40/20`), pantangan, format carousel 7 slide, contoh gaya bahasa, dan 3 prompt image siap pakai.
-2. **[skills/komik-kontras-riset/SKILL.md](./skills/komik-kontras-riset/SKILL.md)** — SOP riset ide konten: wajib mulai sesi baru dengan kuesioner niche (termasuk opsi niche mandiri) → berikan 5 ide topik kontras 2-sisi → tulis naskah lengkap.
-3. **[skills/komik-kontras-style/SKILL.md](./skills/komik-kontras-style/SKILL.md)** — SOP produksi visual: wajib **Photo Character Lock** dari foto acuan Ko Vince di awal → gaya **Cozy Ink Sketch** (`#FAF7F0`, `#23211E`, aksen `#94A3B8` vs `#E9A84C` + `#4D9A6A`) + **Graphic Novel Narration Box** (`#FDFBF5`).
-4. **[referensi/pola-kontras-teardown.md](./referensi/pola-kontras-teardown.md)** — Ringkasan hasil riset struktur & ritme format referensi (hanya pola format & psikologi baca, **bukan** untuk meniru gaya gambar atau naskah referensi).
+1. **[assets/character/CHARACTER-LOCK.md](./assets/character/CHARACTER-LOCK.md)** — **Main Character Lock sudah tersedia!** Foto resmi **Vincent (Ko Vince)** (`kovince-front.jpg` & `kovince-multi-angle.jpg`) + blok prompt `[CHARACTER LOCK]` siap pakai tanpa perlu meminta aset lagi ke user.
+2. **[brief-ko-vince.md](./brief-ko-vince.md)** — Profil & persona Ko Vince, target audiens, pilar konten (`40/40/20`), pantangan, format carousel 7 slide, contoh gaya bahasa, dan 3 prompt image siap pakai.
+3. **[skills/komik-kontras-riset/SKILL.md](./skills/komik-kontras-riset/SKILL.md)** — SOP riset ide konten: wajib mulai sesi baru dengan kuesioner niche (termasuk opsi niche mandiri) → berikan 5 ide topik kontras 2-sisi → tulis naskah lengkap.
+4. **[skills/komik-kontras-style/SKILL.md](./skills/komik-kontras-style/SKILL.md)** — SOP produksi visual **Cozy Ink Sketch** (`#FAF7F0`, `#23211E`, aksen `#94A3B8` vs `#E9A84C` + `#4D9A6A`) + **Graphic Novel Narration Box** (`#FDFBF5`).
+5. **[referensi/pola-kontras-teardown.md](./referensi/pola-kontras-teardown.md)** — Ringkasan hasil riset struktur & ritme format referensi (hanya pola format & psikologi baca, **bukan** untuk meniru gaya gambar atau naskah referensi).
 
 ---
 

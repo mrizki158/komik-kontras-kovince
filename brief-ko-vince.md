@@ -43,7 +43,7 @@
 
 Gaya **Cozy Ink Sketch** (otentik, personal, tidak terasa seperti AI generik) — `1080 × 1350 px` (4:5), sketsa pena tinta arang tua (`#23211E`) di atas kertas katun putih tulang (`#FAF7F0`) dengan margin lega dan detail keseharian Indonesia yang minimalis.
 
-- **Character Lock (Wajib di Awal):** Kunci wajah, gaya rambut, dan baju khas Ko Vince dari foto acuan terlebih dahulu lewat 1 gambar *Master Avatar* sebelum membuat seluruh slide.
+- **Character Lock (Sudah Tersedia — Tidak Perlu Minta Foto Lagi):** Foto acuan resmi **Vincent (Ko Vince)** sudah tersimpan di [assets/character/CHARACTER-LOCK.md](./assets/character/CHARACTER-LOCK.md) (`kovince-front.jpg` & `kovince-multi-angle.jpg` 0°/45°/90° — rambut pendek hitam rapi, kacamata tipis gelap, kaos Henley hitam 3 kancing, smartband hitam tipis di pergelangan tangan kanan).
 - **Kontras 1–2 Warna Aksen (*Watercolor Wash* Tipis):**
   - **Panel Atas:** Dingin redup (*slate blue-grey* `#94A3B8`).
   - **Panel Bawah:** Hangat (*amber* `#E9A84C` + aksen kecil *sage green* `#4D9A6A` pada objek kunci).
